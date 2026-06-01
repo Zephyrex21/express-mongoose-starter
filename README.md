@@ -1,11 +1,11 @@
-# express-mongoose-starter 🚀
+# Express-Mongoose-Starter 
 
 A ready-to-use starter template for building REST APIs with
 **Express.js + MongoDB (Mongoose)**.
 
 ---
 
-## 📦 What's included
+## What's included
 
 | Package | Purpose |
 |---|---|
@@ -19,7 +19,7 @@ A ready-to-use starter template for building REST APIs with
 
 ---
 
-## ⚡ Getting Started
+## Getting Started
 
 ### 1. Clone the repo
 ```bash
@@ -46,7 +46,7 @@ npm start         # production
 
 ---
 
-## 🏗️ How to build on top of this
+## How to build on top of this
 
 **Step 1** — Create your Model in `/models`
 
@@ -60,7 +60,7 @@ Each example file has detailed comments explaining exactly how it works.
 
 ---
 
-## 🔗 API Endpoints (Example)
+## API Endpoints (Example)
 
 | Method | URL | Description |
 |---|---|---|
@@ -72,7 +72,7 @@ Each example file has detailed comments explaining exactly how it works.
 
 ---
 
-## 📚 Learn More
+## Learn More
 
 - [Express.js Docs](https://expressjs.com/)
 - [Mongoose Docs](https://mongoosejs.com/)
